@@ -1,5 +1,5 @@
 ```html
-<!--Colocando códigos CSS en lineas concretas del body-->
+     <!--Colocando códigos CSS en lineas concretas del body-->
 <!doctype html>
 <html>
 
@@ -11,7 +11,7 @@ Hola Mundo
 </body>
 </html>
 
-<!--Integrando CSS en el head-->
+     <!--Integrando CSS en el head-->
 <!doctype html>
 <html>
 
@@ -24,7 +24,7 @@ Hola Mundo
 </body>
 </html>
 
-<!--Empleando un fichero CSS (hoja de estilo)-->
+     <!--Empleando un fichero CSS (hoja de estilo)-->
 <!doctype html>
 <html>
 
