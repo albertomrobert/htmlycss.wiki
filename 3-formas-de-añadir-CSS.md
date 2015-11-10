@@ -11,7 +11,7 @@ Hola Mundo
 </body>
 </html>
 
-     <!--Integrando CSS en el head-->
+     <!--2.INTEGRANDO CSS EN HEAD-->
 <!doctype html>
 <html>
 
@@ -24,7 +24,7 @@ Hola Mundo
 </body>
 </html>
 
-     <!--Empleando un fichero CSS (hoja de estilo)-->
+     <!--USANDO UNA HOJA DE ESTILO EXTERNA-->
 <!doctype html>
 <html>
 
