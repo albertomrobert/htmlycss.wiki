@@ -23,7 +23,6 @@ Hola Mundo
 Hola Mundo
 </body>
 </html>
-```
 
 <!--Empleando un fichero CSS (hoja de estilo)-->
 <!doctype html>
@@ -37,3 +36,4 @@ Hola Mundo
 Hola Mundo
 </body>
 </html>
+```
