@@ -1,5 +1,5 @@
 ```html
-     <!--1.COLOCANDO CSS EN BODY-->
+     <!--1.COLOCANDO CSS EN BODY (No utilizar)-->
 <!doctype html>
 <html>
 
@@ -24,7 +24,7 @@ Hola Mundo
 </body>
 </html>
 
-     <!--USANDO UNA HOJA DE ESTILO EXTERNA-->
+     <!--3.USANDO UNA HOJA DE ESTILO EXTERNA (recomendado)-->
 <!doctype html>
 <html>
 
