@@ -1,5 +1,6 @@
-Formación de reglas CSS
+# Clausula CSS
+**selector { propiedad : valor }**
 
-selector { propiedad : valor }
-
+``css
 p { color : blue; }
+```
