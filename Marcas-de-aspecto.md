@@ -1,10 +1,14 @@
-b <b>negrita (bold)</b>
+**b**
+<b>negrita (bold)</b>
 
-cite <cite>citas</cite>
+**cite**
+<cite>citas o títulos de trabajo, se vuelve cursiva</cite>
 
-<code></code>
+**code**
+<code>códigos</code>
 
-<del></del>
+**del**
+<del>texto que ha sido eliminado</del>
 
 <dfn></dfn>
 
