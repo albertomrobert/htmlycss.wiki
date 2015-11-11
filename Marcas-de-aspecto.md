@@ -40,8 +40,10 @@
 **sub**
 <br>Texto <sub>infraescrito.</sub>
 
-<br><sup></sup>
+**sup**
+<br>Texto <sup>supraescrito.</sup>
 
-<br><time></time>
+**time**
+<br>Definicion de hora <time>10:00</time>
 
 <br><var></var>
