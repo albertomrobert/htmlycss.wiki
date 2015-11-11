@@ -1,36 +1,33 @@
-b <b>negrita</b>
+b <b>negrita (bold)</b>
 
-cite
+cite <cite>citas</cite>
 
-code
+<code></code>
 
-del
+<del></del>
 
-dfn
+<dfn></dfn>
 
-em
+<em></em>
 
-i
+<i></i>
 
-ins
+<ins></ins>
 
-kbd
+<kbd></kbd>
 
-mark
+<mark></mark>
+	
+<q></q>
 
-q
+<samp></samp>
 
-samp
+<small></small>
 
-small
+<sub></sub>
 
-sub
+<sup></sup>
 
-sup
+<time></time>
 
-time
-
-var
-
-
-
+<var></var>
