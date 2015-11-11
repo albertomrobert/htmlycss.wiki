@@ -1,19 +1,19 @@
 **b**
-<br><b>negrita (bold)</b>
+<br>Texto en <b>negrita (bold).</b>
 
 **cite**
-<br><cite>citas o títulos de trabajo, se vuelve cursiva</cite>
+<br>Cuando ponemos<cite>citas o títulos de trabajo,</cite> se vuelve cursiva.
 
 **code**
-<br><code>códigos</code>
+<br>Para introducir<code>códigos en su interior.</code>
 
 **del**
-<br><del>texto que ha sido eliminado</del>
+<br>Texto que ha <del>sido eliminado.</del>
 
 **dfn**
-<br><dfn></dfn>
+<br>Empleado para <dfn>definiones.</dfn>
 
-<br><em></em>
+<br>Para una <em>énfasis.</em>
 
 <br><i></i>
 
