@@ -23,7 +23,7 @@
 <br><ins>Para definir</ins> subrayando un texto.
 
 **kbd**
-<br>Introducción<kbd> marcada del teclado.</kbd>
+<br>Introducción <kbd>marcada del teclado.</kbd>
 
 <br><mark></mark>
 	
@@ -31,7 +31,8 @@
 
 <br><samp></samp>
 
-<br><small></small>
+**small**
+<br>El texto <small>se vuelve mas pequeño.</small>
 
 <br><sub></sub>
 
