@@ -1,37 +1,38 @@
 **b**
-<b>negrita (bold)</b>
+<br><b>negrita (bold)</b>
 
 **cite**
-<cite>citas o títulos de trabajo, se vuelve cursiva</cite>
+<br><cite>citas o títulos de trabajo, se vuelve cursiva</cite>
 
 **code**
-<code>códigos</code>
+<br><code>códigos</code>
 
 **del**
-<del>texto que ha sido eliminado</del>
+<br><del>texto que ha sido eliminado</del>
 
-<dfn></dfn>
+**dfn**
+<br><dfn></dfn>
 
-<em></em>
+<br><em></em>
 
-<i></i>
+<br><i></i>
 
-<ins></ins>
+<br><ins></ins>
 
-<kbd></kbd>
+<br><kbd></kbd>
 
-<mark></mark>
+<br><mark></mark>
 	
-<q></q>
+<br><q></q>
 
-<samp></samp>
+<br><samp></samp>
 
-<small></small>
+<br><small></small>
 
-<sub></sub>
+<br><sub></sub>
 
-<sup></sup>
+<br><sup></sup>
 
-<time></time>
+<br><time></time>
 
-<var></var>
+<br><var></var>
