@@ -19,7 +19,8 @@
 **i**
 <br>Sirve para <i>definir un texto alternativo.</i>
 
-<br><ins></ins>
+**ins**
+<br><ins>Para definir</ins> un texto.
 
 <br><kbd></kbd>
 
