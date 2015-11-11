@@ -1,9 +1,36 @@
-**b**
-<b>negrita</b>
+b <b>negrita</b>
 
-**cite**
+cite
 
-**code**
+code
 
-**del**
+del
+
+dfn
+
+em
+
+i
+
+ins
+
+kbd
+
+mark
+
+q
+
+samp
+
+small
+
+sub
+
+sup
+
+time
+
+var
+
+
 
