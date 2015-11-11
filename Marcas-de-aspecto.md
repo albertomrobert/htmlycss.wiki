@@ -20,9 +20,10 @@
 <br>Sirve para <i>definir un texto alternativo.</i>
 
 **ins**
-<br><ins>Para definir</ins> un texto.
+<br><ins>Para definir</ins> subrayando un texto.
 
-<br><kbd></kbd>
+**kbd**
+<br>Introducción<kbd> marcada del teclado.</kbd>
 
 <br><mark></mark>
 	
