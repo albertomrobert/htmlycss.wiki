@@ -27,15 +27,18 @@
 
 **mark**
 <br>Queda <mark>marcado con un color específico.</mark>
-	
-<br>Para <q>introducir quotes.</q>
 
-<br><samp></samp>
+**q**	
+<br>Para <q>introducir quotes.</q> entre comillas.
+
+**samp**
+<br>En <samp>Ejemplos.</samp>
 
 **small**
 <br>El texto <small>se vuelve mas pequeño.</small>
 
-<br><sub></sub>
+**sub**
+<br>Texto <sub>infraescrito.</sub>
 
 <br><sup></sup>
 
