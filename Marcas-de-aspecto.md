@@ -26,9 +26,9 @@
 <br>Introducción <kbd>marcada del teclado.</kbd>
 
 **mark**
-<br>Queda <mark>marcado.</mark>
+<br>Queda <mark>marcado con un color específico.</mark>
 	
-<br><q></q>
+<br>Para <q>introducir quotes.</q>
 
 <br><samp></samp>
 
