@@ -46,4 +46,5 @@
 **time**
 <br>Definicion de hora <time>10:00</time>
 
-<br><var></var>
+**var**
+<br>Introduce <var>Variables.</var>
