@@ -25,7 +25,8 @@
 **kbd**
 <br>Introducción <kbd>marcada del teclado.</kbd>
 
-<br><mark></mark>
+**mark**
+<br>Queda <mark>marcado.</mark>
 	
 <br><q></q>
 
