@@ -13,9 +13,11 @@
 **dfn**
 <br>Empleado para <dfn>definiones.</dfn>
 
+**em**
 <br>Para una <em>énfasis.</em>
 
-<br><i></i>
+**i**
+<br>Sirve para <i>definir un texto alternativo.</i>
 
 <br><ins></ins>
 
