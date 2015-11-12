@@ -1,7 +1,8 @@
 **FUENTES ESTÁNDAR**
 
-  **Serif**
+  **Serif (paloseco)**
 
-    Georgia
-
+```CSS
+<p><font face="Georgia" color="blue">Georgia</font></p>
+```
 
