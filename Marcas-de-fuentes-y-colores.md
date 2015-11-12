@@ -2,7 +2,7 @@
 
   **Serif (paloseco)**
 
-```CSS
+```HTML
 <p><font face="Georgia" color="blue">Georgia</font></p>
 ```
 
