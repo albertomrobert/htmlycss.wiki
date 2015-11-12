@@ -4,7 +4,7 @@
 
    **enlaces**
    [Dafont](http://www.dafont.com/)
-   [Google compatible fonts](https://www.google.com/fonts)
+   <br>[Google compatible fonts](https://www.google.com/fonts)
 
 **CARTA DE COLORES**
 
