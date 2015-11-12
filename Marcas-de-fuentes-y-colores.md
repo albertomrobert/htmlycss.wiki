@@ -1,9 +1,5 @@
 **FUENTES ESTÁNDAR**
 
-  **Serif (paloseco)**
-```html
-<p><font face="Georgia" color="blue">Georgia</font></p>
-```
-<p><font face="Palatino Linotype" color="blue">Palatino Linotype</font></p>
+![](http://image.slidesharecdn.com/typographypresentation-110928204702-phpapp02/95/web-typography-presentation-4-728.jpg?cb=1317243191)
 
 
