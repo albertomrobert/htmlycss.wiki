@@ -1,13 +1,13 @@
 Etiquetas
-
+```html
     Abren y cierran <h1> </h1>
     Simples <br>
     De atributo <img src="xxxxx.jpg" alt="" />
-
+```
 Títulos
-
-   Las etiquetas h1,h2 hasta h6.... tienen prioridad en buscadores sobre los textos css simples.
-
+```html
+   Las etiquetas <h1>,<h2> hasta <h6>.... tienen prioridad en buscadores sobre los textos css simples.
+```
 Listas
 ```html
   <ol></ol> (ordenadas) 1- 2- 3- ...
