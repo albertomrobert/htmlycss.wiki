@@ -9,6 +9,7 @@ Títulos
    Las etiquetas h1,h2 hasta h6.... tienen prioridad en buscadores sobre los textos css simples.
 
 Listas
-
+```html
   <ol></ol> (ordenadas) 1- 2- 3- ...
   <ul></ul>(desordenadas) puntos
+```
