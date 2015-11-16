@@ -36,7 +36,7 @@ Tablas
    Hay 2 tipos, filas y columna.
    <tr></tr> son las filas
    <td></td> columnas
-
+```
    Ejemplo.
    	<table>
 		<tr>
@@ -46,4 +46,3 @@ Tablas
 			<td>4</td>
 		</tr>
 	</table>
-```
