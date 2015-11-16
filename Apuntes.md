@@ -17,7 +17,6 @@ Listas
 ```
 Enlaces
 ```html
-  <a href="http://www.google.es"> Gooogle</a> (etiqueta de atributo.)
-  (El nombre del link que veremos en la web)
-   Tienen prioridad en buscadores sobre los textos css simples.
+  <a href="http://www.google.es">Google</a>
+  (etiqueta de atributo, seguido del nombre del link que se verá en web.)
 ```
