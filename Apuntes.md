@@ -15,3 +15,9 @@ Listas
   <ul></ul>(desordenadas) puntos.
   <li> elementos de la lista, comun en ambas.
 ```
+Enlaces
+```html
+  <a href="www.google.es"> ///etiqueta de atributo.
+     Gooogle</a> ///El nombre del link que veremos en la web.
+   Tienen prioridad en buscadores sobre los textos css simples.
+```
