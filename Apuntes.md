@@ -4,4 +4,11 @@ Etiquetas
     Simples <br>
     De atributo <img src="xxxxx.jpg" alt="" />
 
-Atributos
+Títulos
+
+   Las etiquetas h1,h2 hasta h6.... tienen prioridad en buscadores sobre los textos css simples.
+
+Listas
+
+  <ol></ol> (ordenadas) 1- 2- 3- ...
+  <ul></ul>(desordenadas) puntos
