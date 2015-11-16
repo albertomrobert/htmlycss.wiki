@@ -12,5 +12,6 @@ Títulos
 Listas
 ```html
   <ol></ol> (ordenadas) 1- 2- 3- ...
-  <ul></ul>(desordenadas) puntos
+  <ul></ul>(desordenadas) puntos.
+  <li> elementos de la lista, comun en ambas.
 ```
