@@ -21,6 +21,11 @@ Enlaces
   (etiqueta de atributo, seguido del nombre del link que se verá en web.)
 
   <img src="http://www.pinterest.com/perro.jpg" "alt="" width="300" height"300"/>
-
   (Introducir una imagen)
+
+<a href="http://www.google.es">
+	<img href="http://www.google.es" src="http://www.pinterest.com/perro.jpg"
+        "alt="" width="300" height"300"/>
+	</a>
+  (Imagen con link)
 ```
