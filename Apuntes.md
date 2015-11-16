@@ -30,3 +30,20 @@ Enlaces
 	</a>
   (Imagen con link)
 ```
+Tablas
+```html
+   <table></table>
+   Hay 2 tipos, filas y columna.
+   <tr></tr> son las filas
+   <td></td> columnas
+
+   Ejemplo.
+   	<table>
+		<tr>
+			<td>1</td>
+			<td>2</td>
+			<td>3</td>
+			<td>4</td>
+		</tr>
+	</table>
+```
