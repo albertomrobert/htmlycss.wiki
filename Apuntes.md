@@ -6,7 +6,8 @@ Etiquetas
 ```
 Títulos
 ```html
-   Las etiquetas <h1>,<h2> hasta <h6>.... tienen prioridad en buscadores sobre los textos css simples.
+   Las etiquetas <h1>,<h2> hasta <h6>....
+   Tienen prioridad en buscadores sobre los textos css simples.
 ```
 Listas
 ```html
