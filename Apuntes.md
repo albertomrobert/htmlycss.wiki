@@ -48,3 +48,8 @@ Tablas
 			<td>4</td>
 		</tr>
 	</table>
+Formularios
+```html
+  <form></form> Campos de datos que pueda introducir el user.
+
+```
