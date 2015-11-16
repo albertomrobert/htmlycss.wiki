@@ -19,4 +19,7 @@ Enlaces
 ```html
   <a href="http://www.google.es">Google</a>
   (etiqueta de atributo, seguido del nombre del link que se verá en web.)
+
+  <img src="http://www.pinterest.com/perro.jpg" "alt="" width="300" height"300" />
+  (Introducir una imagen)
 ```
