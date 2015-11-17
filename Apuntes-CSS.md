@@ -16,9 +16,8 @@ Aplicar css
 
 Selectores, propiedades y valores 
 ```html
-    Abren y cierran <h1> </h1>
-    Simples <br>
-    De atributo <img src="xxxxx.jpg" alt="" />
+    Cambiar colores:
+      Body { background-color:grey; }
 ```
 
 Colores
