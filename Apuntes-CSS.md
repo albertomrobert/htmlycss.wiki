@@ -8,6 +8,10 @@ Aplicar css
         <style>
          p { color:red; }
         </style>
+
+   tercer metodo: Archivo CSS
+       <head>
+        <link rel="stylesheet" href="style.css" />
 ```
 
 Selectores, propiedades y valores 
