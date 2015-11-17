@@ -52,7 +52,8 @@ Formularios
 ```html
   <form></form> Campos de datos que pueda introducir el user.
 
-  <imput type=" > text, password, chekbox, select (desplegable), (cuadrado, multielección),
-  radio (redondo para elegir), submit />
+  <imput type=" > text, password, chekbox, select (desplegable),
+  (cuadrado, multielección), radio (redondo para elegir), submit />
+
   <textarea></___>
 ```
