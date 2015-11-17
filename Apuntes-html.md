@@ -50,10 +50,14 @@ Tablas
 	</table>
 Formularios
 ```html
-  <form></form> Campos de datos que pueda introducir el user.
+  <form action""></form> Campos de datos que pueda introducir el user.
 
   <imput type=" > text, password, chekbox, select (desplegable),
   (cuadrado, multielección), radio (redondo para elegir), submit />
 
-  <textarea></___>
+  <textarea name="" id="" cols="" rows=""></textarea>
+
+  <select>
+      <option>Opcion A</option>
+      <option>Opcion B</option>
 ```
