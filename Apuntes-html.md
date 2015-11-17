@@ -57,7 +57,7 @@ Formularios
 
   <textarea name="" id="" cols="" rows=""></textarea>
 
-  <select>
+  <select name="" id="">
       <option>Opcion A</option>
       <option>Opcion B</option>
   </select>
