@@ -60,4 +60,5 @@ Formularios
   <select>
       <option>Opcion A</option>
       <option>Opcion B</option>
+  </select>
 ```
