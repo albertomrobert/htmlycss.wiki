@@ -16,7 +16,8 @@ Aplicar css
 
 Selectores, propiedades y valores 
 ```html
-    Cambiar colores:
+    Cambiar colores (dentro de head):
+
       Body { background-color:grey; }
 ```
 
