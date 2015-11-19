@@ -27,3 +27,11 @@ Colores
     Simples <br>
     De atributo <img src="xxxxx.jpg" alt="" />
 ```
+
+Posiciones de elementos
+```html
+    Static: Valor por defecto.
+    Absolute: Valores absolutos, que colocamos en coordenadas que de inicio seria 0, 0
+    (arriba-izquierda) X-Y desde donde empieza la pantalla.
+    Relative: Donde colocamos el objeto, sería la guia en donde el absolute partiría.
+```
