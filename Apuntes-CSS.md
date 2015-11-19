@@ -34,4 +34,5 @@ Posiciones de elementos
     Absolute: Valores absolutos, que colocamos en coordenadas que de inicio seria 0, 0
     (arriba-izquierda) X-Y desde donde empieza la pantalla.
     Relative: Donde colocamos el objeto, sería la guia en donde el absolute partiría.
+    Si no hay relative, los absolute parten de 0 en body.
 ```
