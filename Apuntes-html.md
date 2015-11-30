@@ -62,3 +62,7 @@ Formularios
       <option>Opcion B</option>
   </select>
 ```
+
+Tipos de elementos
+    Bloque (block) -> Header, nav, div, p
+    Linea (inline) -> a, b, img, h1,
